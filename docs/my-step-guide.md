@@ -16,7 +16,7 @@ git＋Copilotは「コパ」と呼ぶ。
 3. 修正してpushする
    - 対象ファイルを修正する
    - `git diff` で変更内容を確認する
-   - `git add`、`git commit`、`git push origin Spec` の順に実行する
+   - `git add <対象ファイルのパス>` で対象ファイルを指定してステージし、`git commit`、`git push origin Spec` の順に実行する
 
 4. 内容をチェックする
    - GitHubでPull Requestの「Files changed」を見る
